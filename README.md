@@ -246,6 +246,7 @@
 | [1254-number-of-closed-islands](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
@@ -327,6 +328,7 @@
 | [0207-course-schedule](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0207-course-schedule) |
 | [0684-redundant-connection](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0684-redundant-connection) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2076-process-restricted-friend-requests](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
 |  |
