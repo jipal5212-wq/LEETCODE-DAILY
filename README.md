@@ -44,6 +44,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3665-twisted-mirror-path-count) |
@@ -110,6 +111,7 @@
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1882-process-tasks-using-servers](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1882-process-tasks-using-servers) |
 | [1920-build-array-from-permutation](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1920-build-array-from-permutation) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2256-minimum-average-difference) |
@@ -335,6 +337,7 @@
 | [0200-number-of-islands](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3882-minimum-xor-path-in-a-grid) |
