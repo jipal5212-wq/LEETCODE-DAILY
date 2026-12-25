@@ -179,6 +179,7 @@
 | [0207-course-schedule](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0207-course-schedule) |
 | [0301-remove-invalid-parentheses](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0684-redundant-connection) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1202-smallest-string-with-swaps](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1202-smallest-string-with-swaps) |
@@ -233,6 +234,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -245,6 +247,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -341,6 +344,7 @@
 | [0200-number-of-islands](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0207-course-schedule) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0684-redundant-connection) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1202-smallest-string-with-swaps](https://github.com/jipal5212-wq/LEETCODE-DAILY/tree/master/1202-smallest-string-with-swaps) |
